@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Typing Test</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<canvas id="bg"></canvas>
+<body>
+
+<div class="container">
+
+    <div class="top">
+        <span id="wpm">0 wpm</span>
+        <span id="accuracy">100%</span>
+    </div>
+
+    <div id="text"></div>
+
+    <input id="input" autocomplete="off" autofocus placeholder="start typing...">
+
+</div>
+
+<script>
+const TEXT = {{ text | tojson | safe }};
+</script>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>
